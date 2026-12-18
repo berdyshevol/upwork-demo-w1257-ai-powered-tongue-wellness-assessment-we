@@ -1,5 +1,10 @@
 # Tongue Wellness Check (demo prototype)
 
+## Live demo
+
+https://upwork-demo-w1257-ai-powered-tongue.vercel.app
+
+
 A mobile-first Next.js demo for a holistic dental practice: a patient takes or uploads a photo of their tongue, a vision AI model
 describes it, and they get an **educational** (not diagnostic) report from three perspectives: Traditional Chinese Medicine,
 Ayurveda and biological dentistry / oral health.
