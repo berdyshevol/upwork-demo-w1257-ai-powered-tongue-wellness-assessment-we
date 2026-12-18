@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+/* Placeholder practice palette — swap here and in data/branding.json */
+@theme {
+  --color-brand: #1f6f5c;
+  --color-brand-50: #e9f3ef;
+  --color-brand-100: #d3e7df;
+  --color-brand-dark: #15503f;
+  --color-accent: #e8a598;
+  --color-ink: #16302b;
+  --color-paper: #f7f4ef;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 font-semibold text-white transition hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-40;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-brand/30 bg-white px-5 py-3 font-semibold text-brand transition hover:bg-brand-50;
+}
+.card {
+  @apply rounded-2xl border border-ink/10 bg-white p-5 shadow-sm;
+}

@@ -1,0 +1,5 @@
+[
+  { "id": "tcm", "label": "Traditional Chinese Medicine", "short": "TCM", "intro": "In TCM, tongue body color, coating and shape are read as reflections of Qi, Blood, and the balance of heat, cold and dampness." },
+  { "id": "ayurveda", "label": "Ayurveda", "short": "Ayurveda", "intro": "Ayurveda reads the tongue (jihva pariksha) as a map of digestion (agni), accumulated ama, and the balance of Vata, Pitta and Kapha." },
+  { "id": "oralHealth", "label": "Biological Dentistry / Oral Health", "short": "Oral health", "intro": "Biological dentistry looks at the tongue as part of the oral ecosystem: the oral microbiome, hydration, breathing habits and tissue health." }
+]

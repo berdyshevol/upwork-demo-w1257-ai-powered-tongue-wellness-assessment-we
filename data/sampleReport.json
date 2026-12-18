@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "color": "Pale pink",
+    "coating": "Thin white coating, slightly thicker toward the center",
+    "shape": "Normal width, slightly scalloped edges",
+    "moisture": "Moist, no visible cracks from dryness",
+    "features": ["Faint tooth marks along the sides", "Slightly redder tip"]
+  },
+  "tcm": {
+    "observations": ["Pale-pink body with thin white coat", "Scalloped edges suggest a softer, swollen body", "Redder tip"],
+    "interpretation": "In TCM terms a pale body with tooth marks is often linked with mild Qi deficiency of the Spleen, while a red tip is traditionally associated with Heart heat from stress or short sleep.",
+    "suggestions": ["Favor warm, cooked meals over iced drinks", "Keep a regular sleep window", "Short daily walks after meals"]
+  },
+  "ayurveda": {
+    "observations": ["Thin white coating at the center", "Moist surface", "Reddish tip"],
+    "interpretation": "A light white coat is read in Ayurveda as mild ama with a Kapha tendency in digestion, while the reddish tip hints at some Pitta warmth that may rise with stress.",
+    "suggestions": ["Scrape the tongue gently each morning", "Sip warm water through the day", "Ease off very spicy or fried food"]
+  },
+  "oralHealth": {
+    "observations": ["Even pink tissue without sores", "Thin coating on the back two-thirds", "Edges show tooth contact marks"],
+    "interpretation": "A thin coating is normal and mostly reflects the oral microbiome; tooth marks can come from clenching or a tongue that rests low, which a biological dentist may check with airway and bite in mind.",
+    "suggestions": ["Clean the tongue as part of brushing", "Notice daytime clenching or mouth breathing", "Mention tooth marks at your next dental visit"]
+  }
+}
